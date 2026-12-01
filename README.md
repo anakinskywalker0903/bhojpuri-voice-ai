@@ -8,7 +8,7 @@ The primary research objective is to investigate speech-model architectures (eva
 - **GPU:** NVIDIA GeForce RTX 3050 Laptop GPU (4GB GDDR6 VRAM, Ampere Compute Capability 8.6)
 - **CPU:** AMD Ryzen 7 6800H (8 Physical Cores, 16 Logical Threads)
 - **RAM:** 16 GB DDR5
-- **Storage:** Local Drive D: (167 GB free partition)
+- **Storage:** Local Drive 
 - **OS:** Windows 11
 
 ## Architecture Overview
