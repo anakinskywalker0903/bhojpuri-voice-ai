@@ -1,0 +1,44 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints and model weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+
+# Data and audio artifacts (strictly local on D: drive, not tracked in git)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/metadata/*
+!data/metadata/.gitkeep
+*.wav
+*.mp3
+*.flac
+*.m4a
+
+# Logs and outputs
+logs/
+checkpoints/
+runs/
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE / OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db

@@ -1,0 +1,22 @@
+# Bhojpuri Voice AI — Requirements
+# PyTorch with CUDA 12.4 support must be installed first via the official wheel index:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+
+# Interactive & Development
+jupyter>=1.1.1
+ipykernel>=6.29.5
+
+# Audio Processing & Feature Extraction (CPU-driven)
+soundfile>=0.12.1
+librosa>=0.10.2
+scipy>=1.13.0
+audioread>=3.0.1
+
+# Scientific Computing & Utilities
+numpy>=1.26.0
+pyyaml>=6.0.1
+tqdm>=4.66.5
+matplotlib>=3.9.0
+
+# Testing & Quality Assurance
+pytest>=8.3.0
